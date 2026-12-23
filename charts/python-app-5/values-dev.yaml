@@ -4,7 +4,7 @@ image:
   #repository: glodean19/python-app-5:${{ env.COMMIT_ID}}
   repository: glodean19/python-app-5
   pullPolicy: IfNotPresent
-  tag: python-app-5-dev-latest
+  tag: "15bf99"
 resources:
   requests:
     cpu: 40m
